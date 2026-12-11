@@ -26,6 +26,8 @@ console.log(dateValue)
 
   return (
     <div className="main">
+<marquee style ={{backgrounColor:"yellow", color:"green"}}>Work is Continue </marquee>
+      
       <h1 className="heading">TODO APP</h1>
       <form onSubmit={formHandle}>
 
@@ -36,7 +38,7 @@ console.log(dateValue)
           </div>
 
 
-          <div class="col-4">
+          <div class="col-3">
             <input
               type="date"
               class="form-control"
